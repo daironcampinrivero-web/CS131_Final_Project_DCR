@@ -131,6 +131,7 @@ class ChessBoard {
             String file = String.valueOf((char) ('A' + column));
 
             addPiece(backRank[column], true, file + "1");  
+            addPiece("PAWN", true, file + "2");
             addPiece("PAWN", false, file + "7");           
             addPiece(backRank[column], false, file + "8"); 
         }
